@@ -26,8 +26,7 @@ export default function AboutPage() {
             transition={{ delay: 0.4 }}
             className="max-w-2xl mx-auto text-lg text-gray-600 dark:text-gray-400"
           >
-            I design and build modern web experiences focused on performance,
-            aesthetics, and seamless interaction.
+            I enjoy creating beautiful, performant, and user-friendly web applications that bring ideas to life through code.
           </motion.p>
 
           {/* RESUME */}
@@ -69,10 +68,7 @@ export default function AboutPage() {
             <h2 className="text-2xl font-bold mb-4">Who I Am</h2>
 
             <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-              I’m a frontend developer passionate about crafting elegant
-              interfaces and scalable architectures. I specialize in React,
-              Next.js, and modern UI systems that deliver fast, intuitive
-              experiences.
+              I’m a Full Stack Web Developer with a passion for creating beautiful, performant, and user-friendly web applications. With a strong foundation in both front-end and back-end technologies, I enjoy bringing ideas to life through code.
             </p>
 
             <p className="mt-4 text-gray-600 dark:text-gray-400 leading-relaxed">

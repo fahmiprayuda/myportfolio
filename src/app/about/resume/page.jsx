@@ -27,20 +27,76 @@ const experiences = [
         role: "Fullstack & Frontend Developer",
         company: "Freelance",
         period: "Current",
-        description:
-            "Developing modern web applications with a focus on frontend interfaces, backend REST APIs, and real-world business solutions.",
+        description: [
+            "Developed and maintained full-stack web applications based on client requirements and business needs.",
+            "Built responsive user interfaces using JavaScript, React, Next.js, and Tailwind CSS.",
+            "Developed backend services and RESTful APIs using Laravel and PHP; designed and managed relational databases using MySQL.",
+            "Integrated frontend applications with backend APIs, covering authentication, CRUD operations, validation, and business logic.",
+            "Handled testing, debugging, deployment, maintenance, and direct client communication from requirements through production.",
+        ],
         projects: [
+            "Warehouse Return Management System",
             "Audit Monitoring System",
             "Rumah Warga",
             "Personal Portfolio Website",
         ],
     },
     {
-        role: "Return Administrator",
-        company: "blibli.com",
-        period: "July 2019 — June 2025",
-        description:
-            "Maintained personnel records and updated internal databases to support document management. Handled sensitive information discreetly and collected, arranged, and input information into database systems.",
+        role: "Quality Assurance",
+        company: "SimpelDesa",
+        period: "Jul 2024 – Jun 2025",
+        description: [
+            "Tested the SimpelDesa web CMS dashboard, a village-government platform used by 800+ villages across Indonesia.",
+            "Wrote test cases for login and end-to-end user flows of the core platform and documented them in Confluence.",
+            "Executed smoke tests on new builds and regression tests before each release to catch broken features early.",
+            "Reported bugs in Jira with steps to reproduce, expected and actual results, and retested each fix.",
+            "Checked API endpoints in Postman by sending requests and verifying response data and status codes.",
+        ],
+    },
+    {
+        role: "Warehouse Return Administrator",
+        company: "Blibli.com",
+        period: "Jul 2024 – Jun 2025",
+        description: [
+            "Processed customer returns by checking item condition against stated return reasons.",
+            "Maintained return records and updated internal database systems to ensure data accuracy and up-to-date item status.",
+            "Collected, arranged, and entered operational data while maintaining confidentiality in accordance with company policy and regulations.",
+        ],
+    },
+];
+
+const keyProjects = [
+    {
+        name: "WRMS (Warehouse Return Management System)",
+        technology: "Next.js, TypeScript, Prisma, PostgreSQL, Vitest",
+        description: ["Building an enterprise reverse-logistics platform (1P, 3P, FBB) using Clean Architecture, Strategy Pattern, and an RMA State Machine.",
+            "- Implemented barcode/AWB inbound workflows, NextAuth authentication, Zod validation, ACID transactions, and Vitest unit tests.",]
+
+    },
+    {
+        name: "Audit Internal Monitoring System",
+        technology: "Next.js, React, Tailwind CSS, Laravel, PHP, MySQL",
+        description: ["Built a web-based audit monitoring system for findings, action plans, due dates, evidence verification, and overdue tracking.",
+            "Implemented dashboard reporting, status workflows, department tracking, notifications, and audit trail via RESTful APIs.",]
+
+    },
+    {
+        name: "Rumah Warga — Cluster & Residential Management App",
+        technology: "Next.js, TypeScript, Prisma, PostgreSQL, Vitest",
+        description: ["Developing a full-stack cluster management app covering resident/household (KK) records, block/unit tracking, dues & printable receipts.",
+            "Implemented Next.js frontend with TypeScript, Prisma ORM, PostgreSQL database, and Vitest unit tests.",
+            "Built RESTful APIs with Laravel backend, including authentication, authorization, and data validation.",]
+
+    },
+    {
+        name: "Ava Eats — Frozen Food Catering E-Commerce & POS Platform",
+        technology: "Next.js, React, Tailwind CSS, FastAPI (Python), PostgreSQL",
+        description: ["Built a decoupled catering e-commerce & POS platform with GPS address pinpointing (Leaflet), dynamic promos, and Midtrans Snap (QRIS/VA)",
+            "Implemented a FastAPI backend with PostgreSQL database, including authentication, authorization, and data validation.",
+            "Developed a Next.js frontend with React and Tailwind CSS, including responsive design, dynamic components, and state management.",
+            "Integrated real-time order tracking, stock deduction, and thermal receipt printing for the admin & kitchen POS dashboard.",
+            "Developed an admin & kitchen POS dashboard with real-time order tracking, stock deduction, and thermal receipt printing."],
+
     },
 ];
 
@@ -102,7 +158,7 @@ export default function ResumePage() {
                     transition={{ delay: 0.3 }}
                     className="text-xl font-medium text-gray-700 dark:text-gray-300"
                 >
-                    Fullstack & Frontend Developer
+                    Full Stack Developer | Quality Assurance | Python, PHP, Typescript, Playwright, React, Next.js, Laravel, MySQL
                 </motion.p>
 
                 <motion.p
@@ -111,8 +167,7 @@ export default function ResumePage() {
                     transition={{ delay: 0.4 }}
                     className="max-w-2xl mx-auto text-gray-600 dark:text-gray-400 leading-relaxed"
                 >
-                    I build modern web applications with a focus on clean interfaces,
-                    scalable architecture, and practical solutions for real-world needs.
+                    Experienced in responsive frontend development, RESTful APIs, database-driven applications, authentication, API integration, and end-to-end workflows from requirements through deployment and maintenance. Actively leverages AI-assisted development workflows (Vibe Engineering) to accelerate prototyping, coding, and debugging. Additional hands-on experience in manual Quality Assurance for web applications, API testing with Postman, Jira bug reporting, and Playwright test automation (learning).
                 </motion.p>
 
                 {/* CONTACT */}
@@ -152,7 +207,7 @@ export default function ResumePage() {
                 <motion.a
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.97 }}
-                    href="/cv/CV Fahmi Prayuda.pdf"
+                    href="/cv/resume_fahmi_prayuda.pdf"
                     download
                     className="
           inline-flex items-center gap-2
@@ -174,37 +229,6 @@ export default function ResumePage() {
 
             </section>
 
-            {/* PROFILE */}
-            <motion.section
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                className="
-        rounded-3xl
-        border border-white/30 dark:border-white/10
-        bg-white/50 dark:bg-white/5
-        backdrop-blur-xl
-        p-8 md:p-10
-        shadow-xl
-      "
-            >
-                <div className="flex items-center gap-3 mb-5">
-                    <div className="rounded-xl bg-cyan-500/10 p-3 text-cyan-500">
-                        <Code2 size={22} />
-                    </div>
-
-                    <h2 className="text-2xl font-bold">
-                        Profile
-                    </h2>
-                </div>
-
-                <p className="leading-8 text-gray-600 dark:text-gray-400">
-                    Fullstack & Frontend Developer focused on building modern web
-                    applications and user interfaces. Experienced in frontend
-                    development with React and Next.js, as well as backend development
-                    and REST API integration.
-                </p>
-            </motion.section>
 
             {/* EXPERIENCE */}
             <section>
@@ -263,9 +287,18 @@ export default function ResumePage() {
 
                             </div>
 
-                            <p className="mt-5 leading-7 text-gray-600 dark:text-gray-400">
-                                {experience.description}
-                            </p>
+                            {Array.isArray(experience.description) ? (
+                                <ul className="mt-5 list-disc pl-5 space-y-2 leading-7 text-gray-600 dark:text-gray-400">
+                                    {experience.description.map((item, idx) => (
+                                        <li key={idx}>{item}</li>
+                                    ))}
+                                </ul>
+                            ) : (
+                                <p className="mt-5 leading-7 text-gray-600 dark:text-gray-400 whitespace-pre-line">
+                                    {experience.description}
+                                </p>
+                            )}
+
 
                             {experience.projects && (
                                 <div className="mt-6 flex flex-wrap gap-2">
@@ -291,6 +324,65 @@ export default function ResumePage() {
 
                 </div>
             </section>
+
+
+            {/* Key Projects */}
+            <section>
+
+                <div className="flex items-center gap-3 mb-10">
+                    <div className="rounded-xl bg-purple-500/10 p-3 text-purple-500">
+                        <Code2 size={22} />
+                    </div>
+
+                    <h2 className="text-3xl font-bold">
+                        Key Projects
+                    </h2>
+                </div>
+
+                <div className="grid md:grid-cols-2 gap-6">
+
+                    {keyProjects.map((project, index) => (
+                        <motion.div
+                            key={project.name}
+                            initial={{ opacity: 0, y: 30 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            transition={{ delay: index * 0.1 }}
+                            className="
+              rounded-3xl
+              border border-gray-200/70 dark:border-white/10
+              bg-white/60 dark:bg-white/5
+              backdrop-blur-xl
+              p-7
+              shadow-lg
+            "
+                        >
+                            <h3 className="font-bold text-lg">
+                                {project.name}
+                            </h3>
+
+                            <p className="mt-1 font-medium text-cyan-600 dark:text-cyan-400">
+                                {project.technology}
+                            </p>
+
+                            {Array.isArray(project.description) ? (
+                                <ul className="mt-2 list-disc pl-5 space-y-2 leading-7 text-gray-600 dark:text-gray-400">
+                                    {project.description.map((item, idx) => (
+                                        <li key={idx}>{item}</li>
+                                    ))}
+                                </ul>
+                            ) : (
+                                <p className="mt-2 text-gray-600 dark:text-gray-400">
+                                    {project.description}
+                                </p>
+                            )}
+
+                        </motion.div>
+                    ))}
+
+                </div>
+            </section>
+
 
             {/* INTERNSHIP */}
             <section>

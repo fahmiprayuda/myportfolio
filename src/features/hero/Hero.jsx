@@ -30,9 +30,10 @@ export default function Hero() {
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
-            className="mt-3 text-3xl md:text-5xl font-extrabold tracking-tight bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent"
+            className="mt-3 text-sm md:text-5xl font-extrabold tracking-tight bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent"
           >
-            Frontend Developer — React • Next.js • UI Specialist
+            ‣ Full Stack Developer <br />
+            ‣ Quality Assurance
           </motion.h1>
 
           <motion.p
