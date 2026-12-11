@@ -70,7 +70,7 @@ const keyProjects = [
         name: "WRMS (Warehouse Return Management System)",
         technology: "Next.js, TypeScript, Prisma, PostgreSQL, Vitest",
         description: ["Building an enterprise reverse-logistics platform (1P, 3P, FBB) using Clean Architecture, Strategy Pattern, and an RMA State Machine.",
-            "- Implemented barcode/AWB inbound workflows, NextAuth authentication, Zod validation, ACID transactions, and Vitest unit tests.",]
+            "Implemented barcode/AWB inbound workflows, NextAuth authentication, Zod validation, ACID transactions, and Vitest unit tests.",]
 
     },
     {
@@ -208,7 +208,7 @@ export default function ResumePage() {
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.97 }}
                     href="/cv/resume.fahmi.prayuda.pdf"
-                    download
+                    download="resume.fahmi.prayuda.pdf"
                     className="
           inline-flex items-center gap-2
           rounded-full
