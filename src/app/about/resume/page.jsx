@@ -207,8 +207,8 @@ export default function ResumePage() {
                 <motion.a
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.97 }}
-                    href="/cv/resume.fahmi.prayuda.pdf"
-                    download="resume.fahmi.prayuda.pdf"
+                    href="/cv/Fahmi_Resume.pdf"
+                    download="Fahmi_Resume.pdf"
                     className="
           inline-flex items-center gap-2
           rounded-full
